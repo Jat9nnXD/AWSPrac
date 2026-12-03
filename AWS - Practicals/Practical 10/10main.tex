@@ -1,0 +1,329 @@
+
+\documentclass[12pt,a4paper]{article}
+
+\usepackage[a4paper,margin=22mm,top=22mm,bottom=20mm,headheight=14pt]{geometry}
+\usepackage[T1]{fontenc}
+\usepackage{newtxtext,newtxmath}
+\usepackage{microtype}
+\usepackage{setspace}
+\usepackage{titlesec}
+\usepackage{fancyhdr}
+\usepackage{array,tabularx,booktabs}
+\usepackage[table]{xcolor}
+\usepackage{enumitem}
+\usepackage{hyperref}
+\usepackage{ragged2e}
+\usepackage{caption}
+
+\definecolor{Navy}{HTML}{17365D}
+\definecolor{Blue}{HTML}{24476B}
+\definecolor{PaleBlue}{HTML}{EEF3F8}
+\definecolor{RuleGray}{HTML}{D8E1EA}
+\definecolor{TextGray}{HTML}{475569}
+
+\hypersetup{
+    colorlinks=true,
+    linkcolor=Navy,
+    urlcolor=Blue,
+    citecolor=Navy,
+    pdftitle={Practical No. 6 Assignment},
+    pdfauthor={Jatin Shete}
+}
+
+\setlength{\parindent}{12pt}
+\setlength{\parskip}{4pt}
+\setstretch{1.12}
+\setlist[enumerate]{leftmargin=*,itemsep=3pt,topsep=3pt}
+\setlist[itemize]{leftmargin=*,itemsep=3pt,topsep=3pt}
+
+\titleformat{\section}
+  {\normalfont\bfseries\large\color{Navy}}{\thesection}{0.7em}{}
+\titleformat{\subsection}
+  {\normalfont\bfseries\normalsize\color{Blue}}{\thesubsection}{0.7em}{}
+\titlespacing*{\section}{0pt}{10pt}{7pt}
+\titlespacing*{\subsection}{0pt}{8pt}{4pt}
+
+\pagestyle{fancy}
+\fancyhf{}
+\fancyhead[L]{\small Practical No. 6}
+\fancyhead[R]{\small Multi-Attribute Tables and Decision Making}
+\fancyfoot[L]{\small Symbiosis Institute of Technology, Nagpur}
+\fancyfoot[R]{\small Page \thepage}
+\renewcommand{\headrulewidth}{0.4pt}
+\renewcommand{\footrulewidth}{0pt}
+
+\newcommand{\tocentry}[3]{%
+  \noindent\textbf{#1}\hspace{0.7em}#2\dotfill\textbf{#3}\par\vspace{3pt}}
+\newcommand{\subtocentry}[3]{%
+  \noindent\hspace{1.6em}#1\hspace{0.6em}#2\dotfill #3\par\vspace{2pt}}
+
+\begin{document}
+
+\thispagestyle{empty}
+\vspace*{12mm}
+\begin{center}
+    {\large PRACTICAL NO. 6\par}
+    \vspace{14mm}
+    {\large SYMBIOSIS INTERNATIONAL (DEEMED UNIVERSITY)\par}
+    \vspace{2mm}
+    {\large\bfseries Symbiosis Institute of Technology, Nagpur\par}
+    \vspace{23mm}
+    {\Huge\bfseries\color{Navy} ASSIGNMENT\par}
+    \vspace{8mm}
+    {\LARGE\bfseries Under Which Conditions Are Highlighted\\
+    Multi-Attribute Tables More Effective for Decision Making?\par}
+    \vspace{5mm}
+    {\large A study of visual highlighting, dominance relationships and eye-movement patterns\par}
+\end{center}
+
+\vspace{20mm}
+\begin{center}
+\renewcommand{\arraystretch}{1.55}
+\begin{tabular}{>{\bfseries}p{43mm}p{92mm}}
+Submitted by:       & Jatin Shete\\
+Programme:          & B.Tech. Computer Science and Engineering\\
+Semester / Section: & [Sem - I  Section-D]\\
+Subject:            & [AWS]\\
+Subject Code:       & [Enter subject code]\\
+Submitted to:       & [Ansar Sheikh]\\
+Academic Year:      & 2026--2027\\
+\end{tabular}
+\end{center}
+
+\vfill
+\begin{center}
+Nagpur, Maharashtra, India
+\end{center}
+\clearpage
+
+\thispagestyle{empty}
+\vspace*{4mm}
+\begin{center}
+    {\LARGE\bfseries\color{Navy} CONTENTS\par}
+    \vspace{3mm}
+    {\small PRACTICAL NO. 6 \textbar\ MULTI-ATTRIBUTE TABLES AND DECISION MAKING\par}
+\end{center}
+\vspace{8mm}
+\begin{flushright}
+    \small\bfseries PAGE
+\end{flushright}
+\vspace{-3mm}
+
+\rowcolors{1}{white}{white}
+\noindent
+\colorbox{PaleBlue}{\parbox{\dimexpr\textwidth-2\fboxsep}{\tocentry{1}{Introduction}{1}}}
+\subtocentry{1.1}{Objectives}{1}
+\subtocentry{1.2}{Scope}{2}
+
+\colorbox{PaleBlue}{\parbox{\dimexpr\textwidth-2\fboxsep}{\tocentry{2}{Literature Review}{2}}}
+\subtocentry{2.1}{Multi-Attribute Decision Making}{2}
+\subtocentry{2.2}{Visual Highlighting and Information Search}{2}
+\subtocentry{2.3}{Dominance and Non-Dominance Tables}{3}
+\subtocentry{2.4}{Eye-Tracking in Decision Research}{3}
+
+\colorbox{PaleBlue}{\parbox{\dimexpr\textwidth-2\fboxsep}{\tocentry{3}{Methodology}{3}}}
+\subtocentry{3.1}{Research Design}{3}
+\subtocentry{3.2}{Participants and Apparatus}{4}
+\subtocentry{3.3}{Stimuli and Experimental Conditions}{4}
+\subtocentry{3.4}{Procedure and Measures}{4}
+
+\colorbox{PaleBlue}{\parbox{\dimexpr\textwidth-2\fboxsep}{\tocentry{4}{Results and Findings}{5}}}
+\subtocentry{4.1}{Response Latency}{5}
+\subtocentry{4.2}{Irrational Choices}{5}
+\subtocentry{4.3}{Fixation Shift Patterns}{6}
+
+\colorbox{PaleBlue}{\parbox{\dimexpr\textwidth-2\fboxsep}{\tocentry{5}{Discussion}{6}}}
+\colorbox{PaleBlue}{\parbox{\dimexpr\textwidth-2\fboxsep}{\tocentry{6}{Conclusion}{7}}}
+\colorbox{PaleBlue}{\parbox{\dimexpr\textwidth-2\fboxsep}{\tocentry{}{References}{8}}}
+
+\vfill
+{\footnotesize\color{TextGray}Section numbers and page references are provided for quick navigation.}
+\clearpage
+
+\setcounter{page}{1}
+\pagestyle{fancy}
+\justifying
+
+\section{Introduction}
+Many everyday decisions require a person to compare several alternatives using more than one attribute. For example, when choosing a digital product, a buyer may consider weight, charging time, playback time, storage capacity and warranty. Similar multi-attribute decisions occur in consumer selection, medical treatment choices and voting. A multi-attribute table presents these details in rows and columns so that alternatives can be compared in a compact form [1, 2].
+
+Although tables organise information, they can also create a demanding visual-search task. A decision maker must inspect different cells, understand which direction is desirable for each attribute and combine the information before selecting an alternative. Highlighting selected cells is one way to guide attention. However, highlighting is useful only when its visual meaning matches the information being presented.
+
+A larger numerical value is not always better. Greater storage capacity may be desirable, while greater weight or a longer charging time may be undesirable. Therefore, a table that highlights every numerically larger value can give a misleading impression. In contrast, qualitatively coherent highlighting marks the better value for each attribute, regardless of whether that value is numerically larger or smaller [3, 5].
+
+The study discussed in this assignment examined whether the type of highlighting and the structure of a table influence decision speed, choice quality and visual-search behaviour. It compared qualitatively coherent highlighting, quantitatively coherent highlighting and a control condition without highlighting. It also compared Dominance tables with Non-dominance tables and recorded participants' eye movements during the decisions [5].
+
+\subsection{Objectives}
+The main objectives of this assignment are:
+\begin{enumerate}
+    \item To explain the purpose and use of multi-attribute tables in decision making.
+    \item To distinguish between qualitatively coherent and quantitatively coherent highlighting.
+    \item To understand the difference between Dominance and Non-dominance table structures.
+    \item To examine how highlighting affects response time and irrational choices.
+    \item To understand how eye-tracking and fixation shifts can reveal visual-search strategies.
+    \item To summarise the implications and limitations of the reported experiment.
+\end{enumerate}
+
+\subsection{Scope}
+This assignment is based on the supplied research report concerning highlighted multi-attribute tables and decision making. It focuses on the experiment's design, the three table representations, dominance relationships, response latency, irrational choices and eye-movement patterns. It reports and interprets the findings presented in the source; it does not describe a new experiment conducted by the student.
+
+\clearpage
+\section{Literature Review}
+Research on decision making has examined how people process information when several alternatives and attributes must be considered together. The design of a table can influence which information receives attention and how efficiently a person reaches a decision. The literature relevant to this assignment can be grouped into multi-attribute decision making, visual highlighting, dominance relationships and eye-tracking methods.
+
+\subsection{Multi-Attribute Decision Making}
+Multi-attribute decision making involves evaluating alternatives using multiple criteria. In a consumer choice, one product may perform well on one attribute but poorly on another. This creates trade-offs: the decision maker must consider which attributes matter and how the alternatives compare overall. Information-processing approaches to consumer choice explain that people use search and evaluation strategies that can change according to task complexity [1, 7].
+
+Tables provide a structured way to display these comparisons. Each row can represent an alternative and each column an attribute. However, the user still needs to identify the desirable direction for each attribute and compare the values across rows and columns. The visual layout can therefore affect both the amount of search and the strategy used.
+
+\subsection{Visual Highlighting and Information Search}
+Visual highlighting makes selected cells more noticeable. It can reduce the effort needed to locate important values, but the cue must communicate a meaningful distinction. In the study considered here, qualitatively coherent highlighting marked the better value for each attribute. Quantitatively coherent highlighting marked the numerically larger value, even when a smaller value was preferable. The control condition displayed the same numerical information without highlighting [5].
+
+Earlier work on graphical displays and multi-attribute table design has examined how visual salience and table representation affect decision making and information search [2--4]. The central issue is not simply whether a cell is coloured, but whether the visual cue helps the user interpret the quality of the value correctly.
+
+\subsection{Dominance and Non-Dominance Tables}
+A Dominance table is structured so that only two alternatives remain relevant to the final trade-off. One alternative has better values on four of the five attributes, while the other has the better value on the remaining attribute. The other three alternatives are dominated by one of these two alternatives. Selecting either relevant alternative is treated as rational, while selecting a dominated alternative is classified as irrational [5].
+
+In a Non-dominance table, trade-offs exist among all five alternatives and no alternative dominates the others. The decision maker must compare the alternatives more generally. This distinction matters because highlighting may be more useful when the table contains a clear dominance relationship than when all alternatives involve trade-offs.
+
+\subsection{Eye-Tracking in Decision Research}
+Eye-tracking records where and when participants look while performing a task. Fixations and shifts between cells can provide information about the way people search a table. A horizontal shift refers to movement within the same row, while a vertical shift refers to movement within the same column. These movements can indicate whether a participant is comparing attributes within an alternative or comparing alternatives on a particular attribute [3--5].
+
+The source study divided each trial into a first half and a second half to examine whether visual-search behaviour changed as participants moved towards a decision. This allowed the researchers to investigate a possible two-stage decision strategy.
+
+\clearpage
+\section{Methodology}
+The assignment uses a descriptive, literature-based approach to explain the experiment reported in the supplied research document. The study itself used an eye-tracking experiment in which participants made choices from multi-attribute tables under different visual representations. The following sections summarise the reported research design and procedure [5].
+
+\subsection{Research Design}
+The experiment compared three table representations and two table structures. The representations were: (a) qualitatively coherent highlighting, (b) quantitatively coherent highlighting and (c) no highlighting. The table structures were Dominance and Non-dominance. The researchers examined response latency, irrational choices in Dominance tables and fixation-shift patterns.
+
+\subsection{Participants and Apparatus}
+Twenty-seven Asian participants took part in the experiment. The group consisted of 15 males and 12 females, aged between 20 and 25 years, with a mean age of 21.07 years. Eye-fixation data could not be recorded successfully for eight participants, so the final analysis included nineteen participants. Each participant received JPY 1,100 for taking part [5].
+
+Eye movements were recorded using an EyeLink 1000 eye-tracking system from SR Research. Stimuli were displayed on a 23-inch screen with a resolution of 1,920 $\times$ 1,080 pixels. The viewing distance was approximately 75 cm, and participants' heads were stabilised during the experiment.
+
+\subsection{Stimuli and Experimental Conditions}
+The stimuli were tables containing five digital audio player alternatives and five attributes: weight, charging time, continuous playback time, storage and warranty. Each attribute had two possible levels. The study prepared 48 tables: 24 Dominance tables and 24 Non-dominance tables. Tables contained 9, 11 or 13 better attribute values [5].
+
+The three visual conditions used the same numerical information:
+\begin{itemize}
+    \item \textbf{Qualitatively coherent highlighting:} the better value for each attribute was highlighted. The direction of the better value depended on the attribute.
+    \item \textbf{Quantitatively coherent highlighting:} the numerically larger value was highlighted, whether or not a larger value was actually desirable.
+    \item \textbf{Control condition:} the numerical values were shown without highlighting.
+\end{itemize}
+
+\begin{table}[htbp]
+\centering
+\caption{Summary of the experimental conditions}
+\small
+\renewcommand{\arraystretch}{1.25}
+\begin{tabularx}{\textwidth}{>{\centering\arraybackslash}p{17mm} X X}
+\toprule
+\rowcolor{Blue}
+\color{white}\textbf{Condition} & \color{white}\textbf{Visual representation} & \color{white}\textbf{Purpose of comparison}\\
+\midrule
+A & Better value highlighted for each attribute & Tests meaningful, attribute-based highlighting\\
+B & Numerically larger value highlighted & Tests highlighting based only on numerical size\\
+C & No highlighting & Provides a baseline for comparison\\
+\bottomrule
+\end{tabularx}
+\end{table}
+
+\subsection{Procedure and Measures}
+Participants first received instructions and completed an eye-tracker calibration procedure. Each participant completed three blocks, with 48 trials in each block. The order of the three blocks was counterbalanced. At the beginning of each block, an example table and instructions were presented.
+
+For each trial, a fixation cross appeared for one second, followed by a multi-attribute table. Participants selected the alternative they considered most desirable by pressing the corresponding key. There was no time pressure, and the next trial began immediately after a response. Eye movements were recorded throughout the trials [5].
+
+The main measures were response latency, the number of irrational choices in Dominance tables, and fixation-shift direction. Each trial was divided into first and second halves at the median time between the table appearing and the participant's response.
+
+\clearpage
+\section{Results and Findings}
+The results showed that the effect of highlighting depended on the structure of the table. Qualitatively coherent highlighting was particularly useful in Dominance tables. The study also found that participants changed their visual-search behaviour between the first and second halves of a trial [5].
+
+\subsection{Response Latency}
+Response latency was measured as the time between presentation of the table and the participant's decision. A two-way repeated-measures ANOVA was conducted using table representation and dominance as factors. Participants generally responded faster to Dominance tables than to Non-dominance tables. The main effect of dominance was significant, $F(1, 18) = 17.82$, $p < .01$, with $\eta_p^2 = .50$.
+
+The interaction between table representation and dominance was also significant, $F(2, 36) = 4.14$, $p < .05$, with $\eta_p^2 = .19$. In Dominance tables, response times were shorter when qualitatively coherent highlighting was used than when quantitative highlighting or no highlighting was used. The same pattern was not clearly observed in Non-dominance tables. This indicates that meaningful highlighting was especially useful when a clear dominance relationship existed.
+
+\subsection{Irrational Choices}
+In Dominance tables, choosing one of the three dominated alternatives was classified as an irrational choice. The mean number of irrational choices was $0.42 \pm 1.39$ in the qualitatively coherent condition, $1.32 \pm 2.38$ in the quantitatively coherent condition and $1.68 \pm 2.47$ in the control condition. A one-way repeated-measures ANOVA showed a marginal effect of condition, $F(2, 36) = 3.23$, $p < .10$, with $\eta_p^2 = .15$ [5].
+
+The number of participants who made at least one irrational choice also differed: three participants in the qualitatively coherent condition, ten in the quantitatively coherent condition and twelve in the control condition. The reported Poisson regression analysis indicated significant differences involving the irrational-choice measure between the qualitatively coherent condition and the other conditions.
+
+\begin{table}[htbp]
+\centering
+\caption{Irrational choices in Dominance tables}
+\small
+\renewcommand{\arraystretch}{1.25}
+\begin{tabularx}{\textwidth}{X >{\centering\arraybackslash}p{38mm} >{\centering\arraybackslash}p{42mm}}
+\toprule
+\rowcolor{Blue}
+\color{white}\textbf{Condition} &
+\color{white}\textbf{Mean irrational choices} &
+\color{white}\textbf{Participants with $\geq 1$ irrational choice}\\
+\midrule
+Qualitatively coherent & $0.42 \pm 1.39$ & 3\\
+Quantitatively coherent & $1.32 \pm 2.38$ & 10\\
+No highlighting (control) & $1.68 \pm 2.47$ & 12\\
+\bottomrule
+\end{tabularx}
+\end{table}
+
+\subsection{Fixation Shift Patterns}
+The eye-movement analysis classified shifts between table cells as vertical, horizontal or diagonal. A vertical shift was movement within the same column, while a horizontal shift was movement within the same row. All other shifts were classified as diagonal.
+
+The researchers calculated a transition score using vertical and horizontal shifts:
+\[
+\text{Transition Score} =
+\frac{\text{Vertical Shifts} - \text{Horizontal Shifts}}
+{\text{Vertical Shifts} + \text{Horizontal Shifts}}
+\]
+
+A lower transition score indicates a greater tendency towards horizontal, attribute-based shifts. A higher score indicates a greater tendency towards vertical, alternative-based shifts. The non-highlighted condition had higher transition scores than both highlighted conditions. There was also a significant effect of trial phase, $F(1, 18) = 114.65$, $p < .01$, with $\eta_p^2 = .86$. Scores were lower in the first half of a trial than in the second half across all conditions. This suggests that participants changed their search behaviour as they moved towards a decision [5].
+
+\clearpage
+\section{Discussion}
+The findings indicate that highlighting does not automatically improve every multi-attribute decision. Its usefulness depends on whether the visual cue communicates the actual quality of the attribute value and on the structure of the table. The clearest advantage was found in Dominance tables, where qualitatively coherent highlighting led to faster responses than quantitative highlighting or no highlighting [5].
+
+An important explanation is that qualitatively coherent highlighting gives the same meaning to every highlighted cell: the value is better for that attribute. Participants do not have to independently determine whether a larger or smaller number is desirable in each column. This is important because the desirable direction can differ between attributes. For example, greater storage capacity is generally beneficial, while greater weight or a longer charging time may be less desirable.
+
+The irrational-choice results support this explanation. Only three participants made at least one irrational choice in the qualitatively coherent condition, compared with ten in the quantitatively coherent condition and twelve in the control condition. This pattern suggests that meaningful highlighting may help participants notice dominance relationships and avoid alternatives that are already dominated.
+
+However, the response-time advantage was not clearly observed in Non-dominance tables. In these tables, all five alternatives involved trade-offs, so participants could not reduce the decision to two relevant alternatives. This shows that the usefulness of highlighting depends on the decision structure, not merely on the presence of a visual cue.
+
+The eye-tracking results provide further insight into the decision process. Participants' fixation patterns changed between the first and second halves of a trial. The pattern suggests that participants may initially compare information across attributes and later focus more strongly on alternatives. This is consistent with a two-stage search strategy. Highlighting did not remove this general pattern, although it changed how participants moved between cells.
+
+The study has limitations. First, the Dominance tables used a relatively restricted decision structure because the effective choice was reduced to two alternatives. Real decisions can contain more complicated relationships. Second, each attribute had only two possible levels, whereas real product comparisons may contain several values. The effect of highlighting in more complex tables therefore requires further study. The findings should also be interpreted within the particular experimental task and sample used in the research.
+
+Overall, the results support the use of highlighting when the visual cue has a clear and correct meaning. Highlighting based only on numerical size can be misleading because numerical magnitude does not always represent desirability. A well-designed table should therefore communicate the quality of information rather than simply draw attention to large numbers.
+
+\section{Conclusion}
+Multi-attribute tables help people compare alternatives using several attributes, but they can require considerable visual search. The study examined in this assignment compared qualitatively coherent highlighting, quantitatively coherent highlighting and a non-highlighted control condition. It also examined Dominance and Non-dominance table structures using an eye-tracking experiment.
+
+The main finding was that qualitatively coherent highlighting was particularly effective in Dominance tables. Participants made decisions faster in this condition and fewer participants made irrational choices. The eye-movement analysis also showed that visual-search behaviour changed from the first half to the second half of a decision trial. These findings suggest that meaningful visual cues can support decision making when they correspond to the actual desirability of attribute values.
+
+In conclusion, highlighting should not be applied only because a value is numerically larger or visually prominent. It should represent the information accurately. The study suggests that table designers should consider the meaning of each attribute and the structure of the decision before choosing a highlighting method. Further research is needed to test these effects in more complex tables and realistic decision situations.
+
+\clearpage
+\section*{References}
+\addcontentsline{toc}{section}{References}
+\begin{enumerate}[label={[\arabic*]},leftmargin=*,itemsep=6pt]
+    \item Bettman, J. R. (1979). \textit{An Information Processing Theory of Consumer Choice}. Addison-Wesley, Reading, MA.
+
+    \item Jarvenpaa, S. L. (1990). Graphic displays in decision making---the visual salience effect. \textit{Journal of Behavioral Decision Making, 3}(4), 247--262. \url{https://doi.org/10.1002/bdm.3960030403}
+
+    \item Morii, M., Ideno, T., Takemura, K., \& Okada, M. (2017). Qualitatively coherent representation makes decision-making easier with binary-colored multi-attribute tables: An eye-tracking study. \textit{Frontiers in Psychology, 8}, 1388. \url{https://doi.org/10.3389/fpsyg.2017.01388}
+
+    \item Ideno, T., Morii, M., Takemura, K., \& Okada, M. (2020). On effects of changing multi-attribute table design on decision making: An eye-tracking study. In \textit{Diagrammatic Representation and Inference} (Diagrams 2020), LNCS, vol. 12169. Springer, Cham. \url{https://doi.org/10.1007/978-3-030-54249-8}
+
+    \item Morii, M., Ideno, T., Tamari, Y., Takemura, K., \& Okada, M. (2027). Under which conditions are highlighted multi-attribute tables more effective for decision making? An eye-tracking study. In \textit{Diagrammatic Representation and Inference} (Diagrams 2026), LNCS, vol. 16833, pp. 250--258. Springer, Cham. \url{https://doi.org/10.1007/978-3-032-34178-5}
+
+    \item Shimojima, A., \& Katagiri, Y. (2010). An eye-tracking study of integrative spatial cognition over diagrammatic representations. In \textit{Spatial Cognition}, pp. 262--278. Springer, Berlin. \url{https://doi.org/10.1007/978-3-642-14749-4}
+
+    \item Payne, J. W. (1976). Task complexity and contingent processing in decision making: An information search and protocol analysis. \textit{Organizational Behavior and Human Performance, 16}, 366--387. \url{https://doi.org/10.1016/0030-5073(76)90022-2}
+
+    \item Morii, M., Ideno, T., Tamari, Y., Takemura, K., \& Okada, M. (2024). An eye-tracking study on the effects of using highlighted multi-attribute tables: A preliminary report. In \textit{Diagrammatic Representation and Inference} (Diagrams 2024), LNCS, vol. 14981. Springer, Cham.
+\end{enumerate}
+
+\end{document}
